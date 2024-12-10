@@ -1,5 +1,7 @@
 # Negation in FHIR
 
+> NOTE: This page documents discussions for the resolution of negation statements in Using CQL With FHIR, CPG-on-FHIR, and QICore. The changes relevant for Using CQL With FHIR, CPG, and QICore have been applied, with the exception of some of the extensions for handling deviation from a protocol in CPG.
+
 QICore and CPG have patterns for representing negation
 
 * Events not done for a reason
